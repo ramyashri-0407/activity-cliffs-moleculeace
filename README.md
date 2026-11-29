@@ -23,7 +23,7 @@ Evaluated on official stratified 80/20 `train`/`test` splits across a pre-regist
 - **Graph Neural Network (`04_gnn_model.ipynb`):** 3-layer bond-aware `BondGCN` (15 atom features, 5 edge-type channels: self, single, double, triple, aromatic), trained across 5 random seeds (`0–4`) per target.
 - **Key Result:** Across all 6 targets, the 5-seed BondGCN had higher overall RMSE (0.7287–0.8349) and higher cliff RMSE (0.7318–0.8696) than both Random Forest (0.6292–0.7857) and RBF-SVM (0.6251–0.7667). RF and SVM excelled on non-cliff compounds and showed sharp cliff-specific degradation (especially on EC50 targets), whereas the GNN struggled broadly across both cliff and non-cliff compounds.
 
-[figures/all_models_comparison.png]
+![figures/all_models_comparison.png]
 
 ## Repository Structure
 - `data/` — MoleculeACE benchmark CSVs
