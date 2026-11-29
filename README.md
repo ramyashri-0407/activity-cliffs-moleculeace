@@ -5,5 +5,5 @@
 - **Tanimoto Similarity:** Compares two molecular structures by dividing the number of shared 1s by the total number of 1s present in either molecule.
  ## Day 2: Visualisation of ActivityCliff
  
- -Visualised moleclues having Tanimoto Similarity >=0.9 and potency difference = 10 * difference in experimental potency
+ - Visualised moleclues having Tanimoto Similarity >=0.9 and potency difference = 10 * difference in experimental potency
  
